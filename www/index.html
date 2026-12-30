@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#03040F" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <title>Quran Class Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Doto:wght@700;800&family=Urbanist:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top atmospheric glow -->
+    <div class="ambient-glow" aria-hidden="true"></div>
+
+    <!-- Main scrollable view container -->
+    <main id="main-content" class="main-content" role="main">
+      <!-- Dynamic view rendered by app.js -->
+    </main>
+
+    <!-- Fixed translucent bottom navigation bar -->
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-item active" data-tab="today" aria-label="Today">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9.5z"/></svg>
+        <span>Today</span>
+      </button>
+      <button class="nav-item" data-tab="report" aria-label="Report">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M4 20V10m6 10V4m6 16v-7m4 7H2"/></svg>
+        <span>Report</span>
+      </button>
+      <button class="nav-item" data-tab="students" aria-label="Students">
+        <svg viewBox="0 0 24 24" class="icon"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <span>Students</span>
+      </button>
+      <button class="nav-item" data-tab="settings" aria-label="Settings">
+        <svg viewBox="0 0 24 24" class="icon"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/><circle cx="9" cy="6" r="2.2" fill="var(--nav-dot-fill)"/><circle cx="15" cy="12" r="2.2" fill="var(--nav-dot-fill)"/><circle cx="8" cy="18" r="2.2" fill="var(--nav-dot-fill)"/></svg>
+        <span>Settings</span>
+      </button>
+    </nav>
+
+    <!-- Bottom Sheet / Modal container -->
+    <div id="sheet-backdrop" class="sheet-backdrop hidden" aria-hidden="true"></div>
+    <section id="sheet-container" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-handle"></div>
+      <div id="sheet-body" class="sheet-body"></div>
+    </section>
+
+    <!-- Undo / Info Snackbar -->
+    <div id="snackbar" class="snackbar hidden" role="status" aria-live="polite">
+      <span id="snackbar-text">Saved</span>
+      <button id="snackbar-action" class="snackbar-btn hidden">Undo</button>
+    </div>
+
+    <!-- Offscreen hidden file input for JSON restore -->
+    <input id="restore-file-input" type="file" accept="application/json,.json" class="sr-only" />
+  </div>
+
+  <!-- Capacitor bridge (loaded natively on Android APK, safely absent on web) -->
+  <script src="app.js"></script>
+</body>
+</html>
