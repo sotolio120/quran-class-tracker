@@ -1,0 +1,25 @@
+{
+  "appId": "com.quranclasstracker.app",
+  "appName": "Quran Class Tracker",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "backgroundColor": "#03040F",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false,
+    "backgroundColor": "#03040F"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#3B7DF0",
+      "sound": "default"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#03040F",
+      "overlaysWebView": true
+    }
+  }
+}

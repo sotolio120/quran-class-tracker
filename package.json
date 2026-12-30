@@ -1,0 +1,22 @@
+{
+  "name": "quran-class-tracker",
+  "version": "1.0.0",
+  "description": "Midnight Glow mobile-first Quran class attendance tracker with sibling support, smart reminders, and 2160px PNG reports.",
+  "private": true,
+  "scripts": {
+    "cap:init": "npx cap sync android",
+    "android:add": "npx cap add android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/local-notifications": "^6.1.0",
+    "@capacitor/share": "^6.0.2",
+    "@capacitor/status-bar": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
